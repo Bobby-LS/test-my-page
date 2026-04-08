@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nintendo - Powered by Play</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        nvidia: {
+                            DEFAULT: '#76b900',
+                            dark: '#5a8d00',
+                        },
+                        dark: {
+                            900: '#000000',
+                            800: '#111111',
+                            700: '#1a1a1a',
+                            600: '#333333',
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['"Helvetica Neue"', 'Helvetica', 'Arial', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background-color: #000000;
+            color: #ffffff;
+            font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+        }
+        .nvidia-gradient {
+            background: linear-gradient(90deg, #000000 0%, #111111 50%, #000000 100%);
+        }
+        .glow-effect {
+            box-shadow: 0 0 20px rgba(118, 185, 0, 0.2);
+        }
+        .hover-glow:hover {
+            box-shadow: 0 0 25px rgba(118, 185, 0, 0.5);
+            border-color: #76b900;
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- Navbar -->
+    <nav class="fixed w-full z-50 bg-dark-900 border-b border-dark-600">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+                <div class="flex items-center">
+                    <div class="flex-shrink-0">
+                        <!-- NVIDIA Style Logo but for Nintendo -->
+                        <span class="text-nvidia font-black text-2xl tracking-tighter">NINTENDO</span>
+                    </div>
+                    <div class="hidden md:block">
+                        <div class="ml-10 flex items-baseline space-x-8">
+                            <a href="#" class="text-white hover:text-nvidia px-3 py-2 text-sm font-bold uppercase tracking-wider transition-colors">游戏</a>
+                            <a href="#" class="text-gray-300 hover:text-nvidia px-3 py-2 text-sm font-bold uppercase tracking-wider transition-colors">主机</a>
+                            <a href="#" class="text-gray-300 hover:text-nvidia px-3 py-2 text-sm font-bold uppercase tracking-wider transition-colors">新闻</a>
+                            <a href="#" class="text-gray-300 hover:text-nvidia px-3 py-2 text-sm font-bold uppercase tracking-wider transition-colors">商店</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="hidden md:block">
+                    <button class="bg-nvidia hover:bg-nvidia-dark text-black font-bold py-2 px-6 rounded-none transition-colors">
+                        立即购买
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <div class="relative pt-16 pb-32 flex content-center items-center justify-center min-h-screen nvidia-gradient">
+        <div class="absolute inset-0 w-full h-full bg-dark-900 opacity-80"></div>
+        <div class="absolute inset-0 w-full h-full" style="background-image: radial-gradient(circle at center, rgba(118,185,0,0.15) 0%, transparent 50%);"></div>
+        
+        <div class="container relative mx-auto px-4">
+            <div class="items-center flex flex-wrap">
+                <div class="w-full lg:w-6/12 px-4 ml-auto mr-auto text-center">
+                    <div class="pr-12">
+                        <h1 class="text-white font-black text-5xl md:text-7xl uppercase tracking-tighter mb-4">
+                            超越想象的<br><span class="text-nvidia">游戏体验</span>
+                        </h1>
+                        <p class="mt-4 text-lg text-gray-300 font-light mb-8">
+                            搭载次世代乐趣引擎。从海拉鲁大陆的广阔天空到蘑菇王国的奇妙世界，为您带来无与伦比的沉浸式游玩体验。
+                        </p>
+                        <button class="bg-transparent border-2 border-nvidia text-nvidia hover:bg-nvidia hover:text-black font-bold py-3 px-8 text-lg uppercase tracking-wider transition-all duration-300">
+                            探索游戏阵容
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Featured Games Section -->
+    <section class="pb-20 bg-dark-800 -mt-24 relative z-10">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-wrap">
+                
+                <!-- Game Card 1 -->
+                <div class="lg:pt-12 pt-6 w-full md:w-4/12 px-4 text-center">
+                    <div class="relative flex flex-col min-w-0 break-words bg-dark-700 w-full mb-8 border border-dark-600 hover-glow transition-all duration-300 cursor-pointer">
+                        <div class="h-48 bg-dark-600 w-full relative overflow-hidden">
+                            <!-- Placeholder for Zelda -->
+                            <div class="absolute inset-0 bg-gradient-to-br from-green-900 to-black flex items-center justify-center">
+                                <span class="text-nvidia font-black text-3xl opacity-50">ZELDA</span>
+                            </div>
+                        </div>
+                        <div class="px-6 py-8 flex-auto">
+                            <h6 class="text-xl font-bold uppercase tracking-wider text-white mb-2">塞尔达传说：王国之泪</h6>
+                            <p class="mt-2 mb-4 text-gray-400 text-sm">
+                                探索无尽的天空与大地。利用全新的究极手与余料建造能力，释放您的创造力，拯救海拉鲁。
+                            </p>
+                            <a href="#" class="text-nvidia font-bold hover:text-white transition-colors uppercase text-sm">了解更多 &rarr;</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Game Card 2 -->
+                <div class="w-full md:w-4/12 px-4 text-center">
+                    <div class="relative flex flex-col min-w-0 break-words bg-dark-700 w-full mb-8 border border-dark-600 hover-glow transition-all duration-300 cursor-pointer">
+                        <div class="h-48 bg-dark-600 w-full relative overflow-hidden">
+                            <!-- Placeholder for Mario -->
+                            <div class="absolute inset-0 bg-gradient-to-br from-red-900 to-black flex items-center justify-center">
+                                <span class="text-red-500 font-black text-3xl opacity-50">MARIO</span>
+                            </div>
+                        </div>
+                        <div class="px-6 py-8 flex-auto">
+                            <h6 class="text-xl font-bold uppercase tracking-wider text-white mb-2">超级马力欧兄弟 惊奇</h6>
+                            <p class="mt-2 mb-4 text-gray-400 text-sm">
+                                触碰惊奇花，世界大变革！体验马力欧系列最新的横版动作游戏，享受意想不到的奇妙变化。
+                            </p>
+                            <a href="#" class="text-nvidia font-bold hover:text-white transition-colors uppercase text-sm">了解更多 &rarr;</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Game Card 3 -->
+                <div class="pt-6 w-full md:w-4/12 px-4 text-center">
+                    <div class="relative flex flex-col min-w-0 break-words bg-dark-700 w-full mb-8 border border-dark-600 hover-glow transition-all duration-300 cursor-pointer">
+                        <div class="h-48 bg-dark-600 w-full relative overflow-hidden">
+                            <!-- Placeholder for Metroid -->
+                            <div class="absolute inset-0 bg-gradient-to-br from-blue-900 to-black flex items-center justify-center">
+                                <span class="text-blue-500 font-black text-3xl opacity-50">METROID</span>
+                            </div>
+                        </div>
+                        <div class="px-6 py-8 flex-auto">
+                            <h6 class="text-xl font-bold uppercase tracking-wider text-white mb-2">银河战士 究极 4</h6>
+                            <p class="mt-2 mb-4 text-gray-400 text-sm">
+                                穿上萨姆斯·阿兰的动力服。在令人惊叹的第一人称视角下，探索未知的异星世界，迎击宇宙威胁。
+                            </p>
+                            <a href="#" class="text-nvidia font-bold hover:text-white transition-colors uppercase text-sm">了解更多 &rarr;</a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Tech Specs Style Section -->
+    <section class="py-20 bg-dark-900 border-t border-dark-600">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-wrap items-center">
+                <div class="w-full md:w-5/12 px-4 mr-auto ml-auto">
+                    <h3 class="text-3xl mb-2 font-black uppercase tracking-tighter text-white">
+                        SWITCH <span class="text-nvidia">ARCHITECTURE</span>
+                    </h3>
+                    <p class="text-lg font-light leading-relaxed mt-4 mb-4 text-gray-400">
+                        随时随地，畅玩无阻。结合家用主机与掌上游戏机的双重优势，为您提供无缝切换的终极游戏体验。
+                    </p>
+                    <ul class="list-none mt-6">
+                        <li class="py-2">
+                            <div class="flex items-center">
+                                <div>
+                                    <span class="text-xs font-semibold inline-block py-1 px-2 uppercase rounded-full text-black bg-nvidia mr-3">
+                                        TV 模式
+                                    </span>
+                                </div>
+                                <div>
+                                    <h4 class="text-gray-300">连接大屏幕，享受高清沉浸画质</h4>
+                                </div>
+                            </div>
+                        </li>
+                        <li class="py-2">
+                            <div class="flex items-center">
+                                <div>
+                                    <span class="text-xs font-semibold inline-block py-1 px-2 uppercase rounded-full text-black bg-nvidia mr-3">
+                                        掌机模式
+                                    </span>
+                                </div>
+                                <div>
+                                    <h4 class="text-gray-300">携带便携，精彩游戏不离手</h4>
+                                </div>
+                            </div>
+                        </li>
+                        <li class="py-2">
+                            <div class="flex items-center">
+                                <div>
+                                    <span class="text-xs font-semibold inline-block py-1 px-2 uppercase rounded-full text-black bg-nvidia mr-3">
+                                        桌面模式
+                                    </span>
+                                </div>
+                                <div>
+                                    <h4 class="text-gray-300">分享 Joy-Con，随时开启双人对战</h4>
+                                </div>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+                <div class="w-full md:w-4/12 px-4 mr-auto ml-auto mt-12 md:mt-0">
+                    <div class="relative flex flex-col min-w-0 break-words w-full shadow-lg rounded-lg bg-nvidia glow-effect">
+                        <div class="w-full align-middle rounded-t-lg bg-black h-64 flex items-center justify-center border-b-4 border-nvidia">
+                            <h1 class="text-white font-black text-4xl tracking-widest">SWITCH</h1>
+                        </div>
+                        <blockquote class="relative p-8 mb-4">
+                            <h4 class="text-xl font-bold text-black">
+                                性能与乐趣的完美结合
+                            </h4>
+                            <p class="text-md font-medium mt-2 text-dark-800">
+                                搭载定制化 NVIDIA Tegra 处理器，为您的每一次跳跃、挥剑和冲刺提供强劲动力。
+                            </p>
+                        </blockquote>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark-900 pt-8 pb-6 border-t border-dark-600">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-wrap items-center md:justify-between justify-center">
+                <div class="w-full md:w-4/12 px-4 mx-auto text-center">
+                    <div class="text-sm text-gray-500 font-semibold py-1">
+                        Copyright © 2026 NINTENDO (Styled as NVIDIA). <br>
+                        This is a conceptual design.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
